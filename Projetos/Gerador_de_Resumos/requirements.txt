@@ -1,0 +1,15 @@
+# Gerador de Resumos
+# Dependências específicas do projeto
+
+# LLM (via shared/llm_factory.py)
+openai>=2.0.0
+python-dotenv>=1.0.0
+
+# Extração de PDF
+pdfplumber>=0.11.0
+
+# Interface web
+streamlit>=1.36.0
+
+# Análise de dados
+pandas>=2.2.0

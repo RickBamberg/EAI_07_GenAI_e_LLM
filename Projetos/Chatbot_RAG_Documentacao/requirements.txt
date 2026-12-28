@@ -1,0 +1,16 @@
+# Chatbot RAG — Documentação
+# Dependências específicas do projeto
+
+# RAG
+chromadb>=1.5.0
+sentence-transformers>=2.7.0
+
+# LLM (via shared/llm_factory.py)
+openai>=2.0.0
+python-dotenv>=1.0.0
+
+# Interface web
+streamlit>=1.36.0
+
+# Utilitários
+pandas>=2.2.0
