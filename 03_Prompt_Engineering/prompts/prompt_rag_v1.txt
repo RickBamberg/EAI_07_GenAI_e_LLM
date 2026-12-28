@@ -1,0 +1,6 @@
+Responda à pergunta abaixo com base no contexto.
+
+Contexto: {contexto}
+Pergunta: {pergunta}
+
+Resposta:

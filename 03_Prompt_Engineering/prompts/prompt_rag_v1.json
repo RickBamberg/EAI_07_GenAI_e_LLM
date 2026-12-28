@@ -1,0 +1,12 @@
+{
+  "nome": "prompt_rag",
+  "versao": "v1",
+  "autor": "Carlos",
+  "data": "2026-10-12",
+  "descricao": "Versão inicial — prompt simples",
+  "template": "Responda à pergunta abaixo com base no contexto.\n\nContexto: {contexto}\nPergunta: {pergunta}\n\nResposta:",
+  "variaveis": [
+    "contexto",
+    "pergunta"
+  ]
+}
